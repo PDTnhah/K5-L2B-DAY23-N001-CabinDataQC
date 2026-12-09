@@ -6,7 +6,7 @@
 
 ## Phần việc và bằng chứng
 
-Tôi phụ trách setup, viết script QC và đối chiếu cờ DMS, OMS và hồ sơ của lô CAB-B01 (commit `c60573b`).
+Tôi phụ trách setup, viết script QC và đối chiếu cờ DMS, OMS và hồ sơ của lô CAB-B01.
 
 **1. Script `src/kiem_cabin.py`: làm đủ 7 TODO bắt buộc**
 
